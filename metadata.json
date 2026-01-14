@@ -1,0 +1,7 @@
+{
+  "name": "MathHero: 萌动口算大冒险",
+  "description": "一个专为小学生设计的趣味口算练习应用，结合AI导师提供个性化反馈和趣味数学挑战。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
